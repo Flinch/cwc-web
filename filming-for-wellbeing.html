@@ -62,8 +62,14 @@
         align-items: end;
         margin-top: 70px;
         background:
-          linear-gradient(90deg, rgba(28, 24, 20, 0.82) 0%, rgba(28, 24, 20, 0.48) 54%, rgba(28, 24, 20, 0.08) 100%),
-          url("assets/img/filmmaking/categoryOne/4.jpg") center 42% / cover no-repeat;
+          linear-gradient(
+            90deg,
+            rgba(28, 24, 20, 0.82) 0%,
+            rgba(28, 24, 20, 0.48) 54%,
+            rgba(28, 24, 20, 0.08) 100%
+          ),
+          url("assets/img/filmmaking/categoryOne/4.jpg") center 42% / cover
+            no-repeat;
       }
 
       .article-hero__inner {
@@ -78,7 +84,9 @@
         align-items: center;
         gap: 9px;
         margin-bottom: 18px;
-        font: 700 0.75rem/1 Poppins, sans-serif;
+        font:
+          700 0.75rem/1 Poppins,
+          sans-serif;
         letter-spacing: 0.12em;
         text-transform: uppercase;
       }
@@ -94,7 +102,9 @@
         max-width: 760px;
         margin: 0 0 22px;
         color: #fff;
-        font: 600 clamp(2.25rem, 5vw, 4.75rem)/1.02 Muli, sans-serif;
+        font:
+          600 clamp(2.25rem, 5vw, 4.75rem)/1.02 Muli,
+          sans-serif;
         letter-spacing: 0;
       }
 
@@ -103,7 +113,9 @@
         align-items: center;
         flex-wrap: wrap;
         gap: 12px;
-        font: 500 0.86rem/1.4 Poppins, sans-serif;
+        font:
+          500 0.86rem/1.4 Poppins,
+          sans-serif;
         color: rgba(255, 255, 255, 0.88);
       }
 
@@ -120,25 +132,29 @@
       }
 
       .article-body__inner {
-        width: calc(100% - 40px);
-        max-width: 1440px;
-        margin: 0 auto;
+        width: calc(100% - 40px) !important;
+        max-width: 900px !important;
+        margin: 0 auto !important;
       }
 
       .article-body__inner > p,
       .article-body__inner > b,
       .article-body__inner > h2 {
-        max-width: 1440px;
+        max-width: 900px !important;
       }
 
       .article-body__inner p {
         margin: 0 0 24px;
         color: #47433f;
-        font: 400 1.08rem/1.78 Open Sans, sans-serif;
+        font:
+          400 1.08rem/1.78 Open Sans,
+          sans-serif;
       }
 
       .article-body__inner p:first-of-type {
-        font: 400 1.28rem/1.72 Muli, sans-serif;
+        font:
+          400 1.28rem/1.72 Muli,
+          sans-serif;
         color: var(--cwc-ink);
       }
 
@@ -146,7 +162,9 @@
         float: left;
         margin: 8px 10px 0 0;
         color: var(--cwc-red);
-        font: 600 4.6rem/0.72 Georgia, serif;
+        font:
+          600 4.6rem/0.72 Georgia,
+          serif;
       }
 
       .article-body__inner h2 {
@@ -154,7 +172,9 @@
         padding-top: 26px;
         border-top: 1px solid var(--cwc-line);
         color: var(--cwc-ink);
-        font: 600 2rem/1.18 Muli, sans-serif;
+        font:
+          600 2rem/1.18 Muli,
+          sans-serif;
         letter-spacing: 0;
       }
 
@@ -173,9 +193,10 @@
 
       .article-body__inner > h2.mt-5,
       .article-body__inner > .row.g-3 {
-        width: min(1120px, calc(100vw - 40px));
-        margin-left: 50%;
-        transform: translateX(-50%);
+        width: 100%;
+        max-width: 900px;
+        margin-left: 0;
+        transform: none;
       }
 
       .article-body__inner > h2.mt-5 {
@@ -186,13 +207,13 @@
       }
 
       .article-body__inner > .row.g-3 {
-        --bs-gutter-x: 1px;
-        --bs-gutter-y: 1px;
-        margin-bottom: 24px;
+        --bs-gutter-x: 8px;
+        --bs-gutter-y: 8px;
+        margin: 0 0 24px;
       }
 
       .article-body__inner > .row.g-3 > div {
-        padding: 0.5px;
+        padding: 4px;
       }
 
       .article-body__inner > .row.g-3 img {
@@ -206,7 +227,9 @@
       .article-gallery-section h2 {
         margin: 0 0 26px;
         color: var(--cwc-ink);
-        font: 600 clamp(1.65rem, 3vw, 2.35rem)/1.2 Muli, sans-serif;
+        font:
+          600 clamp(1.65rem, 3vw, 2.35rem)/1.2 Muli,
+          sans-serif;
       }
 
       .article-gallery {
@@ -240,7 +263,9 @@
         padding-top: 28px;
         border-top: 1px solid var(--cwc-line);
         color: var(--cwc-muted);
-        font: 600 0.78rem/1 Poppins, sans-serif;
+        font:
+          600 0.78rem/1 Poppins,
+          sans-serif;
         text-transform: uppercase;
         letter-spacing: 0.08em;
       }
@@ -284,16 +309,16 @@
 
         .article-body__inner > h2.mt-5,
         .article-body__inner > .row.g-3 {
-          width: calc(100vw - 32px);
+          width: 100%;
         }
 
         .article-body__inner > .row.g-3 {
-          --bs-gutter-x: 1px;
-          --bs-gutter-y: 1px;
+          --bs-gutter-x: 8px;
+          --bs-gutter-y: 8px;
         }
 
         .article-body__inner > .row.g-3 > div {
-          padding: 0.5px;
+          padding: 4px;
         }
       }
     </style>
@@ -311,7 +336,10 @@
       <section class="article-hero" aria-labelledby="article-title">
         <div class="article-hero__inner">
           <div class="article-eyebrow">CWC News &amp; Media</div>
-          <h1 id="article-title">Filming for Wellbeing: When Creativity Becomes a Pathway to Connection</h1>
+          <h1 id="article-title">
+            Filming for Wellbeing: When Creativity Becomes a Pathway to
+            Connection
+          </h1>
           <div class="article-meta">
             <span>ChildCare &amp; Wellness Clinics</span>
             <span class="article-meta__dot" aria-hidden="true"></span>
@@ -322,363 +350,356 @@
 
       <article class="article-body">
         <div class="article-body__inner">
-        <div class="row gx-4 gx-lg-5 justify-content-center">
-          <div class="col-md-10 col-lg-8 col-xl-7">
-            <p class="mt-5">
-              At Childcare and Wellness Clinics, we believe that wellbeing
-              extends beyond the treatment of illness. It includes how people
-              express themselves, connect with others, build confidence and find
-              meaningful ways to engage with their experiences.
-            </p>
-            <p>
-              It was from this perspective that Childcare and Wellness Clinics
-              welcomed <b>Flexible Films</b> for a special creative programme,
-              <b>“Filming for Wellbeing.”</b>
-            </p>
-            <p>
-              The workshop brought together filmmaking and wellbeing in a way
-              that encouraged participants to explore the power of storytelling,
-              creativity and self-expression not simply as filmmaking skills,
-              but as tools for connection and personal growth.
-            </p>
-            <h2 class="mt-4">Why filmmaking for wellbeing?</h2>
-            <p>For Flexible Films, filmmaking has always been about people.</p>
-            <p>
-              Founded in 2002 by filmmakers Sybil and Russell, Flexible Films
-              has developed extensive experience working across health and
-              social care, mental health, education and community settings.
-              Their work with organisations including the NHS Trust, Time to
-              Change, Mind and the Race Equality Foundation reflects a
-              longstanding interest in using film to communicate experiences
-              that matter.
-            </p>
-            <p>
-              Their approach is deliberately people-centred: inclusive,
-              transparent, simple and, importantly, enjoyable.
-            </p>
-            <p>
-              With a background that includes facilitating a mental health
-              filmmaking group for 12 years, Flexible Films understands that
-              being placed in front of a camera can feel unfamiliar or
-              intimidating. Their approach is therefore designed to put people
-              at ease, creating an environment where participants can
-              communicate naturally and confidently.
-            </p>
-            <p>
-              This philosophy formed an important part of Filming for Wellbeing.
-            </p>
-            <h2 class="mt-4">Creating, learning, and expressing</h2>
-            <p>
-              The programme was designed around the principle of
-              <b>“Learn whilst doing.”</b>
-            </p>
-            <p>
-              Rather than limiting participants to classroom-based instruction,
-              the workshop gave them opportunities to experience the filmmaking
-              process practically. Participants moved through an orientation,
-              individual practical sessions and a concluding debrief, allowing
-              them to learn, experiment and reflect along the way.
-            </p>
-            <p>
-              The emphasis was not simply on learning how to operate equipment
-              or produce technically polished footage. It was about discovering
-              what happens when people are given the opportunity to tell
-              stories, communicate ideas and see themselves as creators.
-            </p>
-            <p>
-              Through the process, participants were encouraged to develop
-              confidence, explore creativity and become more comfortable
-              expressing themselves through film.
-            </p>
-            <h2 class="mt-4">
-              Life in Frames: Stories of wellbeing, one frame at a time
-            </h2>
-            <p>
-              <b>Filming for Wellbeing</b> is envisioned as more than a
-              workshop. It provides the foundation for an ongoing creative
-              storytelling series at Childcare and Wellness Clinics:
-              <b>Life in Frames.</b>
-            </p>
-            <p>
-              Through <i>Life in Frames,</i> individual stories and experiences
-              can be captured and shared through film giving people the
-              opportunity to pause, reflect, express themselves and connect with
-              others through their stories.
-            </p>
-            <p>
-              Each instalment offers a different perspective. A different voice.
-              A different experience.
-            </p>
-            <p>
-              Together, these stories create a growing collection of moments
-              that reflect the many dimensions of human wellbeing.
-            </p>
-            <p>
-              The name <b>Life in Frames</b> speaks to the idea that life is
-              made up of moments, some ordinary and some significant, some
-              challenging and some joyful. Film allows us to capture these
-              moments, look at them differently and give them a voice.
-            </p>
-            <p>
-              In this way, Life in Frames is not simply about making videos. It
-              is about <b>people, stories and the experiences that shape us.</b>
-            </p>
+          <p class="mt-5">
+            At Childcare and Wellness Clinics, we believe that wellbeing extends
+            beyond the treatment of illness. It includes how people express
+            themselves, connect with others, build confidence and find
+            meaningful ways to engage with their experiences.
+          </p>
+          <p>
+            It was from this perspective that Childcare and Wellness Clinics
+            welcomed <b>Flexible Films</b> for a special creative programme,
+            <b>“Filming for Wellbeing.”</b>
+          </p>
+          <p>
+            The workshop brought together filmmaking and wellbeing in a way that
+            encouraged participants to explore the power of storytelling,
+            creativity and self-expression not simply as filmmaking skills, but
+            as tools for connection and personal growth.
+          </p>
+          <h2 class="mt-4">Why filmmaking for wellbeing?</h2>
+          <p>For Flexible Films, filmmaking has always been about people.</p>
+          <p>
+            Founded in 2002 by filmmakers Sybil and Russell, Flexible Films has
+            developed extensive experience working across health and social
+            care, mental health, education and community settings. Their work
+            with organisations including the NHS Trust, Time to Change, Mind and
+            the Race Equality Foundation reflects a longstanding interest in
+            using film to communicate experiences that matter.
+          </p>
+          <p>
+            Their approach is deliberately people-centred: inclusive,
+            transparent, simple and, importantly, enjoyable.
+          </p>
+          <p>
+            With a background that includes facilitating a mental health
+            filmmaking group for 12 years, Flexible Films understands that being
+            placed in front of a camera can feel unfamiliar or intimidating.
+            Their approach is therefore designed to put people at ease, creating
+            an environment where participants can communicate naturally and
+            confidently.
+          </p>
+          <p>
+            This philosophy formed an important part of Filming for Wellbeing.
+          </p>
+          <h2 class="mt-4">Creating, learning, and expressing</h2>
+          <p>
+            The programme was designed around the principle of
+            <b>“Learn whilst doing.”</b>
+          </p>
+          <p>
+            Rather than limiting participants to classroom-based instruction,
+            the workshop gave them opportunities to experience the filmmaking
+            process practically. Participants moved through an orientation,
+            individual practical sessions and a concluding debrief, allowing
+            them to learn, experiment and reflect along the way.
+          </p>
+          <p>
+            The emphasis was not simply on learning how to operate equipment or
+            produce technically polished footage. It was about discovering what
+            happens when people are given the opportunity to tell stories,
+            communicate ideas and see themselves as creators.
+          </p>
+          <p>
+            Through the process, participants were encouraged to develop
+            confidence, explore creativity and become more comfortable
+            expressing themselves through film.
+          </p>
+          <h2 class="mt-4">
+            Life in Frames: Stories of wellbeing, one frame at a time
+          </h2>
+          <p>
+            <b>Filming for Wellbeing</b> is envisioned as more than a workshop.
+            It provides the foundation for an ongoing creative storytelling
+            series at Childcare and Wellness Clinics:
+            <b>Life in Frames.</b>
+          </p>
+          <p>
+            Through <i>Life in Frames,</i> individual stories and experiences
+            can be captured and shared through film giving people the
+            opportunity to pause, reflect, express themselves and connect with
+            others through their stories.
+          </p>
+          <p>
+            Each instalment offers a different perspective. A different voice. A
+            different experience.
+          </p>
+          <p>
+            Together, these stories create a growing collection of moments that
+            reflect the many dimensions of human wellbeing.
+          </p>
+          <p>
+            The name <b>Life in Frames</b> speaks to the idea that life is made
+            up of moments, some ordinary and some significant, some challenging
+            and some joyful. Film allows us to capture these moments, look at
+            them differently and give them a voice.
+          </p>
+          <p>
+            In this way, Life in Frames is not simply about making videos. It is
+            about <b>people, stories and the experiences that shape us.</b>
+          </p>
 
-            <h2 class="mt-4">Film as a tool for empowerment</h2>
-            <p>
-              Flexible Films' experience has shown that film can be both
-              <b>therapeutic and empowering.</b> When people are given the right
-              environment, encouragement and reassurance, a camera can become
-              more than a recording device it can become a means of
-              communication.
-            </p>
-            <p>
-              Their innovative <b>Magic Video Box,</b> developed in 2015, is one
-              example of this philosophy in practice. Designed to make speaking
-              directly to camera easier and more comfortable, the approach helps
-              people relax and engage naturally with the filming process.
-            </p>
-            <p>
-              That people-first philosophy was central to the workshop at CWC.
-            </p>
-            <p>
-              The goal was not to turn everyone into professional filmmakers. It
-              was to help participants discover that their voices, experiences
-              and perspectives are worth expressing and that creativity can
-              provide another way to communicate and connect.
-            </p>
+          <h2 class="mt-4">Film as a tool for empowerment</h2>
+          <p>
+            Flexible Films' experience has shown that film can be both
+            <b>therapeutic and empowering.</b> When people are given the right
+            environment, encouragement and reassurance, a camera can become more
+            than a recording device it can become a means of communication.
+          </p>
+          <p>
+            Their innovative <b>Magic Video Box,</b> developed in 2015, is one
+            example of this philosophy in practice. Designed to make speaking
+            directly to camera easier and more comfortable, the approach helps
+            people relax and engage naturally with the filming process.
+          </p>
+          <p>
+            That people-first philosophy was central to the workshop at CWC.
+          </p>
+          <p>
+            The goal was not to turn everyone into professional filmmakers. It
+            was to help participants discover that their voices, experiences and
+            perspectives are worth expressing and that creativity can provide
+            another way to communicate and connect.
+          </p>
 
-            <h2 class="mt-4">A creative approach to holistic wellbeing</h2>
-            <p>
-              At Childcare and Wellness Clinics, we recognise that wellbeing is
-              multidimensional. While healthcare remains an important part of
-              wellbeing, people also need opportunities for creativity,
-              meaningful engagement, social connection and self-expression.
-            </p>
-            <p>
-              <b>Filming for Wellbeing</b> offers an opportunity to explore this
-              broader understanding of wellness.
-            </p>
-            <p>
-              By bringing together CWC's commitment to holistic wellbeing and
-              Flexible Films' experience in participatory filmmaking, the
-              programme creates a space where creativity and wellbeing can meet.
-            </p>
-            <p>
-              The experience reinforces an important idea:
-              <b
-                >wellbeing can be supported in many different ways, and
-                sometimes the opportunity to create, tell a story and be heard
-                can make a meaningful difference.</b
-              >
-            </p>
-            <h2 class="mt-4">The beginning of a story</h2>
-            <p>
-              The completion of the initial workshop marked not simply the end
-              of a training programme, but the beginning of a creative journey.
-            </p>
-            <p>
-              Through <b>Life in Frames,</b> we look forward to continuing to
-              explore the stories, experiences and perspectives that make us who
-              we are one story, one moment and one frame at a time.
-            </p>
-            <p>
-              We are grateful to <b>Flexible Films</b> for sharing their
-              expertise, experience and people-centred approach, and to
-              <b>Revitalize Wellness and Holistic Gardens</b> for their role in
-              bringing this creative wellbeing initiative to life.
-            </p>
-            <p>
-              <b>
-                Because wellbeing is not only about how we are cared for. It is
-                also about having the space, confidence and opportunity to
-                express who we are.</b
-              >
-            </p>
-            <h2 class="mt-5 mb-4">The Production</h2>
-            <div class="row g-3">
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryOne/1.jpg"
-                  class="w-100 mb-3"
-                  alt="Filming for Wellbeing workshop"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryOne/2.jpg"
-                  class="w-100"
-                  alt="Filming for Wellbeing workshop"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryOne/3.jpg"
-                  class="w-100"
-                  alt="Filming for Wellbeing workshop"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryOne/4.jpg"
-                  class="w-100"
-                  alt="Filming for Wellbeing workshop"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryOne/5.jpeg"
-                  class="w-100"
-                  alt="Filming for Wellbeing workshop"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryOne/6.jpeg"
-                  class="w-100"
-                  alt="Filming for Wellbeing workshop"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryOne/7.jpeg"
-                  class="w-100"
-                  alt="Creative filmmaking activities"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryOne/8.jpeg"
-                  class="w-100"
-                  alt="Creative filmmaking activities"
-                />
-              </div>
+          <h2 class="mt-4">A creative approach to holistic wellbeing</h2>
+          <p>
+            At Childcare and Wellness Clinics, we recognise that wellbeing is
+            multidimensional. While healthcare remains an important part of
+            wellbeing, people also need opportunities for creativity, meaningful
+            engagement, social connection and self-expression.
+          </p>
+          <p>
+            <b>Filming for Wellbeing</b> offers an opportunity to explore this
+            broader understanding of wellness.
+          </p>
+          <p>
+            By bringing together CWC's commitment to holistic wellbeing and
+            Flexible Films' experience in participatory filmmaking, the
+            programme creates a space where creativity and wellbeing can meet.
+          </p>
+          <p>
+            The experience reinforces an important idea:
+            <b
+              >wellbeing can be supported in many different ways, and sometimes
+              the opportunity to create, tell a story and be heard can make a
+              meaningful difference.</b
+            >
+          </p>
+          <h2 class="mt-4">The beginning of a story</h2>
+          <p>
+            The completion of the initial workshop marked not simply the end of
+            a training programme, but the beginning of a creative journey.
+          </p>
+          <p>
+            Through <b>Life in Frames,</b> we look forward to continuing to
+            explore the stories, experiences and perspectives that make us who
+            we are one story, one moment and one frame at a time.
+          </p>
+          <p>
+            We are grateful to <b>Flexible Films</b> for sharing their
+            expertise, experience and people-centred approach, and to
+            <b>Revitalize Wellness and Holistic Gardens</b> for their role in
+            bringing this creative wellbeing initiative to life.
+          </p>
+          <p>
+            <b>
+              Because wellbeing is not only about how we are cared for. It is
+              also about having the space, confidence and opportunity to express
+              who we are.</b
+            >
+          </p>
+          <h2 class="mt-5 mb-4">The Production</h2>
+          <div class="row g-3">
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryOne/1.jpg"
+                class="w-100 mb-3"
+                alt="Filming for Wellbeing workshop"
+              />
             </div>
-            <h2 class="mt-5 mb-4">
-              Cross section of the audience during the workshop
-            </h2>
-            <div class="row g-3">
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryTwo/1.jpeg"
-                  class="w-100"
-                  alt="Filming for Wellbeing workshop"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryTwo/2.jpeg"
-                  class="w-100"
-                  alt="Filming for Wellbeing workshop"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryTwo/3.jpeg"
-                  class="w-100"
-                  alt="Filming for Wellbeing workshop"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryTwo/4.jpeg"
-                  class="w-100"
-                  alt="Filming for Wellbeing workshop"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryTwo/5.jpeg"
-                  class="w-100"
-                  alt="Filming for Wellbeing workshop"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryTwo/6.jpeg"
-                  class="w-100"
-                  alt="Filming for Wellbeing workshop"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryTwo/7.jpeg"
-                  class="w-100"
-                  alt="Creative filmmaking activities"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryTwo/8.jpeg"
-                  class="w-100"
-                  alt="Creative filmmaking activities"
-                />
-              </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryOne/2.jpg"
+                class="w-100"
+                alt="Filming for Wellbeing workshop"
+              />
             </div>
-            <h2 class="mt-5 mb-4">Presentation of certificates and others</h2>
-            <div class="row g-3">
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryThree/1.jpeg"
-                  class="w-100"
-                  alt="Filming for Wellbeing workshop"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryThree/2.jpeg"
-                  class="w-100"
-                  alt="Filming for Wellbeing workshop"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryThree/3.jpeg"
-                  class="w-100"
-                  alt="Filming for Wellbeing workshop"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryThree/4.jpeg"
-                  class="w-100"
-                  alt="Filming for Wellbeing workshop"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryThree/5.jpeg"
-                  class="w-100"
-                  alt="Filming for Wellbeing workshop"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryThree/6.jpeg"
-                  class="w-100"
-                  alt="Filming for Wellbeing workshop"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryThree/7.jpeg"
-                  class="w-100"
-                  alt="Creative filmmaking activities"
-                />
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <img
-                  src="assets/img/filmmaking/categoryThree/8.jpeg"
-                  class="w-100"
-                  alt="Creative filmmaking activities"
-                />
-              </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryOne/3.jpg"
+                class="w-100"
+                alt="Filming for Wellbeing workshop"
+              />
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryOne/4.jpg"
+                class="w-100"
+                alt="Filming for Wellbeing workshop"
+              />
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryOne/5.jpeg"
+                class="w-100"
+                alt="Filming for Wellbeing workshop"
+              />
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryOne/6.jpeg"
+                class="w-100"
+                alt="Filming for Wellbeing workshop"
+              />
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryOne/7.jpeg"
+                class="w-100"
+                alt="Creative filmmaking activities"
+              />
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryOne/8.jpeg"
+                class="w-100"
+                alt="Creative filmmaking activities"
+              />
+            </div>
+          </div>
+          <h2 class="mt-5 mb-4">
+            Cross section of the audience during the workshop
+          </h2>
+          <div class="row g-3">
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryTwo/1.jpeg"
+                class="w-100"
+                alt="Filming for Wellbeing workshop"
+              />
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryTwo/2.jpeg"
+                class="w-100"
+                alt="Filming for Wellbeing workshop"
+              />
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryTwo/3.jpeg"
+                class="w-100"
+                alt="Filming for Wellbeing workshop"
+              />
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryTwo/4.jpeg"
+                class="w-100"
+                alt="Filming for Wellbeing workshop"
+              />
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryTwo/5.jpeg"
+                class="w-100"
+                alt="Filming for Wellbeing workshop"
+              />
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryTwo/6.jpeg"
+                class="w-100"
+                alt="Filming for Wellbeing workshop"
+              />
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryTwo/7.jpeg"
+                class="w-100"
+                alt="Creative filmmaking activities"
+              />
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryTwo/8.jpeg"
+                class="w-100"
+                alt="Creative filmmaking activities"
+              />
+            </div>
+          </div>
+          <h2 class="mt-5 mb-4">Presentation of certificates and others</h2>
+          <div class="row g-3">
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryThree/1.jpeg"
+                class="w-100"
+                alt="Filming for Wellbeing workshop"
+              />
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryThree/2.jpeg"
+                class="w-100"
+                alt="Filming for Wellbeing workshop"
+              />
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryThree/3.jpeg"
+                class="w-100"
+                alt="Filming for Wellbeing workshop"
+              />
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryThree/4.jpeg"
+                class="w-100"
+                alt="Filming for Wellbeing workshop"
+              />
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryThree/5.jpeg"
+                class="w-100"
+                alt="Filming for Wellbeing workshop"
+              />
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryThree/6.jpeg"
+                class="w-100"
+                alt="Filming for Wellbeing workshop"
+              />
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryThree/7.jpeg"
+                class="w-100"
+                alt="Creative filmmaking activities"
+              />
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <img
+                src="assets/img/filmmaking/categoryThree/8.jpeg"
+                class="w-100"
+                alt="Creative filmmaking activities"
+              />
             </div>
           </div>
         </div>
       </article>
-
-
     </main>
 
     <footer id="footer">
@@ -689,7 +710,11 @@
       </script>
     </footer>
 
-    <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+    <a
+      href="#"
+      class="back-to-top d-flex align-items-center justify-content-center"
+      ><i class="bi bi-arrow-up-short"></i
+    ></a>
 
     <script src="assets/vendor/aos/aos.js"></script>
     <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
